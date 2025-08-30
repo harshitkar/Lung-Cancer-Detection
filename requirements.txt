@@ -1,0 +1,6 @@
+seaborn 
+tensorflow 
+scikit-learn 
+matplotlib 
+tqdm 
+opencv-python
